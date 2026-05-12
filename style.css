@@ -1,0 +1,15 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+    background-color: rgba(128, 128, 128, 0.735);
+}
+#registerform{
+    height: 70vh;
+    background-color: rgba(73, 155, 214, 0.5);
+    margin: 3% auto;
+    display: flex;
+    justify-content: space-evenly;
+    box-shadow: 0 0 10px;
+    border-radius: 30px;
+    padding: 20px;
+}
